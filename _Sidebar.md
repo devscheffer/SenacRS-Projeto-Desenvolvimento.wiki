@@ -8,10 +8,8 @@
     1. [ Status Report][Status Report]
 
 [Visão de Produto]: wiki/Vis%C3%A3o-de-Produto
-[Comparativo com Sistemas Correlatos]: wiki/comparativo
-[Setup do Projeto]: wiki/setup
-[2021-09-22]: https: wiki/2021-09-22
+[Comparativo com Sistemas Correlatos]: wiki/Comparativo-com-Sistemas-Correlatos
+[Setup do Projeto]: wiki/Setup-do-Projeto
+[2021-09-22]: https: wiki/Status-Report:-2021-09-22
 [Issues]: wiki/Template-Issues
 [Status Report]: wiki/Template-Status_Report
-
-
