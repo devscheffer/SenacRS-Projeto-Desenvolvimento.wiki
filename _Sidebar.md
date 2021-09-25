@@ -13,4 +13,3 @@
 [2021-09-22]: wiki/Status-Report:-2021-09-22
 [Issues]: wiki/Template-Issues
 [Status Report]: wiki/Template-Status_Report
-https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Comparativo-com-Sistemas-Correlatos
