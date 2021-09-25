@@ -13,7 +13,7 @@
 
 [setup]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Setup-do-Projeto
 
-[2021-09-22]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report:-2021-09-22
+[2021-09-22]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-09-22
 
 [Issues]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Template-Issues
 
