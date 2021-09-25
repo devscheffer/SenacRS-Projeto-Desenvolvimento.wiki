@@ -7,14 +7,15 @@
     1. [Issues][Issues]
     1. [Status Report][status_report]
 
-[visao_produto]: wiki/Vis%C3%A3o-de-Produto
+[visao_produto]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Vis%C3%A3o-de-Produto
 
-[comparativo]: wiki/Comparativo-com-Sistemas-Correlatos
+[comparativo]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Comparativo-com-Sistemas-Correlatos
 
-[setup]: wiki/Setup-do-Projeto
+[setup]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Setup-do-Projeto
 
-[2021-09-22]: wiki/Status-Report:-2021-09-22
+[2021-09-22]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report:-2021-09-22
 
-[Issues]: wiki/Template-Issues
+[Issues]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Template-Issues
 
-[status_report]: wiki/Template-Status_Report
+[status_report]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Template-Status_Report
+
