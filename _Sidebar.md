@@ -1,10 +1,8 @@
 1. [Visão de Produto][visao_produto]
 1. [Comparativo com Sistemas Correlatos][comparativo]
 1. [Setup do Projeto][setup]
- <details open>
- <summary>1. Status Report</summary>
+1. Status Report
      1. [2021-09-22][2021-09-22]
-</details >
 1. Boas Práticas
     1. [Issues][issues]
     1. [Status Report][status_report]
