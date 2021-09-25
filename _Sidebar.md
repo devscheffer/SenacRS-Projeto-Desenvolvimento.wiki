@@ -1,20 +1,20 @@
-1. [Visão de Produto][Visão de Produto]
-1. [Comparativo com Sistemas Correlatos][Comparativo com Sistemas Correlatos]
-1. [Setup do Projeto][Setup do Projeto]
+1. [Visão de Produto][visao_produto]
+1. [Comparativo com Sistemas Correlatos][comparativo]
+1. [Setup do Projeto][setup]
 1. Status Report
-    1. [ 2021-09-22][2021-09-22]
+    1. [2021-09-22][2021-09-22]
 1. Boas Práticas
-    1. [ Issues][ Issues]
-    1. [ Status Report][Status Report]
+    1. [Issues][Issues]
+    1. [Status Report][status_report]
 
-[Visão de Produto]: wiki/Vis%C3%A3o-de-Produto
+[visao_produto]: wiki/Vis%C3%A3o-de-Produto
 
-[Comparativo com Sistemas Correlatos]: wiki/Comparativo-com-Sistemas-Correlatos
+[comparativo]: wiki/Comparativo-com-Sistemas-Correlatos
 
-[Setup do Projeto]: wiki/Setup-do-Projeto
+[setup]: wiki/Setup-do-Projeto
 
 [2021-09-22]: wiki/Status-Report:-2021-09-22
 
 [Issues]: wiki/Template-Issues
 
-[Status Report]: wiki/Template-Status_Report
+[status_report]: wiki/Template-Status_Report
