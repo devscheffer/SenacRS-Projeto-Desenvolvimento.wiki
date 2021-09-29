@@ -1,4 +1,5 @@
 Welcome to the SenacRS-Projeto-Desenvolvimento wiki!
 
 Usando o angular:
-https://discord.com/channels/878308203883020298/878308203883020302
+
+https://trusting-cardboard-e11.notion.site/Angular-f163e909517e4d5ba93077a963adffae
