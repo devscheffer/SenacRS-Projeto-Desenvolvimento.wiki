@@ -29,6 +29,8 @@ Não foi possível terminar a feature **[Controle de Pressão dos Pneus]**, foi 
 
 ## Sprint Review
 
+Conforme os issues citados nos links acima.
+
 ## Sprint Retrospective
 
 ## Sprint Planning
