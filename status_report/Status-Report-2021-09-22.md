@@ -33,4 +33,4 @@ Não foi possível terminar a feature **[Controle de Pressão dos Pneus]**, foi 
 
 ## Sprint Planning
 
-Criar um entregável do cadastro de pressão do pneu.
+Meta: Possibilitar o cadastro da pressão do pneu.
