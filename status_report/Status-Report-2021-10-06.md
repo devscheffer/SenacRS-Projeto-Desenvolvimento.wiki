@@ -26,7 +26,7 @@
 | [#11]     | [#12]       | Cassiano,Lucas,Jonathan | Work in Progress |
 | [#18]     | [#77]       | Leonardo                | Done             |
 
-[#66]:[https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/66]
+[#66]:https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/66
 [#16]:[https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/16]
 [#17]:[https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/17]
 [#18]:[https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/18]
