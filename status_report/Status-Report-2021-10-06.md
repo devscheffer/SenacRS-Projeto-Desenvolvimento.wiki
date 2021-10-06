@@ -16,15 +16,15 @@
 
 ## Detalhamento de atividades realizad
 
-| Feature | Atividade | Responsável             | Status           |
-| ------- | --------- | ----------------------- | ---------------- |
-| [#16]     | [#66]       | Gerson                  | Review           |
-| [#17]     | [#67]       | Gerson                  | Review           |
-| [#18]     | [#68]       | Gerson                  | Review           |
-| [#69]     | [#70]       | Gerson                  | Review           |
-| [#11]     | [#15]       | Gerson                  | Work in Progress |
-| [#11]     | [#12]       | Cassiano,Lucas,Jonathan | Work in Progress |
-| [#18]     | [#77]       | Leonardo                | Done             |
+| Feature                               | Atividade          | Responsável             | Status           |
+| ------------------------------------- | ------------------ | ----------------------- | ---------------- |
+| [Cadastro de Quilometragem][#16]      | [API-CRUD ][#66]   | Gerson                  | Review           |
+| [Cadastro de combustível][#17]        | [API-CRUD ][#67]   | Gerson                  | Review           |
+| [Cadastro de Manutenção ][#18]        | [API-CRUD ][#68]   | Gerson                  | Review           |
+| [Cadastro/login de Usuário ][#69]     | [API-CRUD ][#70]   | Gerson                  | Review           |
+| [Cadastro de pressão dos pneus ][#11] | [Integração ][#15] | Gerson                  | Work in Progress |
+| [Cadastro de pressão dos pneus ][#11] | [Front ][#12]      | Cassiano,Lucas,Jonathan | Work in Progress |
+| [Cadastro de Manutenção ][#18]        | [Dataset ][#77]    | Leonardo                | Done             |
 
 [#66]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/66
 [#16]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/16
@@ -39,7 +39,6 @@
 [#15]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/15
 [#12]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/12
 [#77]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/77
-
 
 ## Observações gerais
 
