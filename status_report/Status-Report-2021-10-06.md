@@ -40,6 +40,7 @@
 [#12]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/12
 [#77]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/issues/77
 
+
 ## Observações gerais
 
 Problema enfrentado na integração entre o back e o front por falta de conhecimento de minha parte (Gerson). Planejo focar na integração do front com o back na próxima sprint.
