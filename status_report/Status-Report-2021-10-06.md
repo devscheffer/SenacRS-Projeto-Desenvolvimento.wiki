@@ -46,7 +46,8 @@ Problema enfrentado na integração entre o back e o front por falta de conhecim
 
 ## Sprint Review
 
-Foi feito o deploy da api no Heroku.
+- Foi feito o deploy da api no Heroku;
+- Criação da tela de cadastro de pressão de pneu.
 
 ## Sprint Retrospective
 
