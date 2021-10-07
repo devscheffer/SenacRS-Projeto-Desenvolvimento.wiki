@@ -51,3 +51,5 @@ Foi feito o deploy da api no Heroku.
 ## Sprint Retrospective
 
 ## Sprint Planning
+
+Meta: Implementar telas de cadastro e visualização de pressão do pneu, combustível e manutenção.
