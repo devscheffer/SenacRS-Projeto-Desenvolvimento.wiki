@@ -69,6 +69,6 @@ Pontos positivos observados:
 - Elaboração do menu principal do sistema;
 - Criação da tela de login;
 - Integrações com API;
-- Criação de telas de visualização de manutenção, quilometragem e combustível.
+- Criação de telas de visualização de dados de manutenção, quilometragem e combustível.
 
 Meta: Implementar telas de cadastro e visualização de pressão do pneu, combustível e manutenção.
