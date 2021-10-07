@@ -62,5 +62,12 @@ Pontos positivos observados:
 - Transmissão de conhecimentos entre os membros do grupo;
 
 ## Sprint Planning
+- Criar tela de cadastro de manutenção;
+- Criar tela de cadastro de quilometragem;
+- Criar tela de cadastro de combustível;
+- Elaboração do menu principal do sistema;
+- Criação da tela de login;
+- Integrações com API;
+- Criação de telas de visualização de manutenção, quilometragem e combustível.
 
 Meta: Implementar telas de cadastro e visualização de pressão do pneu, combustível e manutenção.
