@@ -47,9 +47,19 @@ Problema enfrentado na integração entre o back e o front por falta de conhecim
 ## Sprint Review
 
 - Foi feito o deploy da api no Heroku;
-- Criação da tela de cadastro de pressão de pneu.
+- Criação da tela de cadastro de pressão de pneu (sem integração com API).
 
 ## Sprint Retrospective
+
+Pontos negativos observados:
+- Falta de comunicação no sprint planning;
+- Tarefas não demandadas do melhor jeito;
+- Nem todos tinha tarefas a fazer na sprint;
+- Falta de comunicação nos commits e merges do projeto.
+Pontos positivos observados:
+- Ajuda entre membros do grupo para criarem as telas do front;
+- Reuniões no final de semana para o time se reunir;
+- Transmissão de conhecimentos entre os membros do grupo;
 
 ## Sprint Planning
 
