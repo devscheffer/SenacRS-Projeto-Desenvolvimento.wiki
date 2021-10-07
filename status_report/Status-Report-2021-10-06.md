@@ -56,6 +56,7 @@ Pontos negativos observados:
 - Tarefas não demandadas do melhor jeito;
 - Nem todos tinha tarefas a fazer na sprint;
 - Falta de comunicação nos commits e merges do projeto.
+
 Pontos positivos observados:
 - Ajuda entre membros do grupo para criarem as telas do front;
 - Reuniões no final de semana para o time se reunir;
