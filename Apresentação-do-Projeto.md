@@ -1,7 +1,7 @@
 ## Instruções gerais:
 
 - Serão 15 minutos de apresentação e 15 minutos de feedback dos avaliadores e resposta às perguntas;
-- É importante que **todos os integrantes** do projeto tenham participação direta tanto na elaboração, quanto na apresentação do projeto.
+- É importante que ***todos os integrantes*** do projeto tenham participação direta tanto na elaboração, quanto na apresentação do projeto.
 
 ### Apresentação dos integrantes:
 
