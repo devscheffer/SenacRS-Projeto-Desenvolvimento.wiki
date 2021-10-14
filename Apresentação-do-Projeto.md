@@ -16,8 +16,8 @@
 - Análise de concorrência e comparativos realizados;
 - Aspectos diferenciais do projeto;
 - Dica: ao falar do brainstorm podem apresentar:
- - **a matriz esforço X impacto usada**;
- - **a análise de concorrência podem apresentar a tabela comparativa de projetos correlatos e identificar claramente os diferenciais do projeto de vocês**.
+   - **a matriz esforço X impacto usada**;
+   - **a análise de concorrência podem apresentar a tabela comparativa de projetos correlatos e identificar claramente os diferenciais do projeto de vocês**.
 
 # Definição da solução:
 
