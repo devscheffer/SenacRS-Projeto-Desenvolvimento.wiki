@@ -7,7 +7,7 @@
 
 - Experiência na área;
 - Funções exerce na equipe;
-- Dica: podem mostrar o T-Shaped para ilustrar a suas áreas de interesse e conhecimento.
+- Dica: **podem mostrar o T-Shaped para ilustrar a suas áreas de interesse e conhecimento**.
 
 # Definição problema e concepção do projeto:
 
