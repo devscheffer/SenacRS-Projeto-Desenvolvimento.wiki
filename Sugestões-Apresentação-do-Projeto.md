@@ -50,7 +50,7 @@ Dica: **quanto mais visual esta parte for, melhor. Ou seja, esquemas visuais par
 - Quem ficou responsável por o que;
 - Quais foram as dificuldades superadas;
 - Outros fatos importantes;
-- Dica: **aqui é o momento de apresentar as particularidades do que ocorreu em cada equipe, mas cuidado com a "choradeira" **😛 
+- Dica: ** aqui é o momento de apresentar as particularidades do que ocorreu em cada equipe, mas cuidado com a "choradeira" ** 😛 
 
 # Restrospectiva:
 
