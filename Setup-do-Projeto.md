@@ -4,7 +4,6 @@
 * Angular
 
 # Back-End
-* SQL
 * Javascript/Typescript
 * NodeJS
 * ExpressJS
