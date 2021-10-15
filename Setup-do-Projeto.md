@@ -2,6 +2,7 @@
 * Javascript/Typescript
 * HTML/CSS
 * Angular
+* Bootstrap
 
 # Back-End
 * Javascript/Typescript
@@ -13,4 +14,4 @@
 * Github
 * VS Code
 * Figma (Prototipagem)
-* Bootstrap
+
