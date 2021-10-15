@@ -1,6 +1,6 @@
 ## Objetivo
 
-Criar um app para ser usado para registros de alterações no carro do usuário.
+**Criar** um app para registrar alterações no carro do usuário
 
 **Para** proprietário de automóveis
 
@@ -8,7 +8,7 @@ Criar um app para ser usado para registros de alterações no carro do usuário.
 
 **O** Herbie-21
 
-**É** app multiplataforma
+**É** um app multiplataforma
 
 **Que** facilita o acompanhamento da condição do veículo
 
