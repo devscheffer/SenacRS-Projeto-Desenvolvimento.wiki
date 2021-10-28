@@ -12,8 +12,13 @@
 
 ## Features selecionadas para desenvolvimento
 
--   Gráfico de Gastos
+-   cadastro de manutenção
+- cadastro de quilometragem 
+- cadastro de combustível
+- tela de login 
+- menu principal do sistema
 -   Integração
+- Visualização gráfica
 
 ## Detalhamento de atividades realizadas
 
