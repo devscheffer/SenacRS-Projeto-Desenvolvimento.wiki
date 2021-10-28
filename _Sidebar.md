@@ -17,7 +17,7 @@
 [status_report]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Template-Status_Report
 [2021-09-22]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-09-22
 [2021-10-06]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-10-06
-[2021-10-27]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-10-06
+[2021-10-27]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-10-27
 [apresentacao]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Apresenta%C3%A7%C3%A3o-do-Projeto
 
 
