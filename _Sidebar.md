@@ -4,6 +4,7 @@
 1. Status Report
      1. [2021-09-22][2021-09-22]
      2. [2021-10-06][2021-10-06]
+     3. [2021-10-0276][2021-10-27]
 2. Boas Práticas
     1. [Issues][issues]
     2. [Status Report][status_report]
@@ -16,6 +17,7 @@
 [status_report]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Template-Status_Report
 [2021-09-22]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-09-22
 [2021-10-06]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-10-06
+[2021-10-27]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Status-Report-2021-10-06
 [apresentacao]: https://github.com/devscheffer/SenacRS-Projeto-Desenvolvimento/wiki/Apresenta%C3%A7%C3%A3o-do-Projeto
 
 
